@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SynthexAI - Synthesizing Intelligence</title>
+    <meta name="description" content="Exploring the frontiers of AI research and development">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Three.js for animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container-fluid">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <span class="top-bar-text">Exploring the Frontiers of AI</span>
+                </div>
+                <div class="col-md-6 text-end">
+                    <a href="#research" class="top-bar-link">Research Papers</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <div class="logo">
+                        <svg width="40" height="40" viewBox="0 0 100 100" class="logo-svg">
+                            <defs>
+                                <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#E0F7FA;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#FF00FF;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <circle cx="50" cy="50" r="45" fill="none" stroke="url(#logoGradient)" stroke-width="2"/>
+                            <circle cx="30" cy="30" r="8" fill="#E0F7FA"/>
+                            <circle cx="70" cy="30" r="8" fill="#E0F7FA"/>
+                            <circle cx="30" cy="70" r="8" fill="#E0F7FA"/>
+                            <circle cx="70" cy="70" r="8" fill="#E0F7FA"/>
+                            <circle cx="50" cy="50" r="12" fill="#FF00FF"/>
+                            <line x1="30" y1="30" x2="50" y2="50" stroke="#E0F7FA" stroke-width="2"/>
+                            <line x1="70" y1="30" x2="50" y2="50" stroke="#E0F7FA" stroke-width="2"/>
+                            <line x1="30" y1="70" x2="50" y2="50" stroke="#E0F7FA" stroke-width="2"/>
+                            <line x1="70" y1="70" x2="50" y2="50" stroke="#E0F7FA" stroke-width="2"/>
+                        </svg>
+                        <span class="logo-text">SynthexAI</span>
+                    </div>
+                </a>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#research">Research</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#models">Models</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#careers">Careers</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#blog">Blog</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div id="neural-network-canvas"></div>
+        <div class="hero-content">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8 text-center">
+                        <h1 class="hero-title">Synthesizing Intelligence</h1>
+                        <p class="hero-subtitle">Pioneering the next generation of artificial intelligence through cutting-edge research and innovative model development</p>
+                        <a href="#research" class="btn btn-primary btn-lg">View Research</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Areas -->
+    <section id="research" class="research-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h2 class="section-title">Research Areas</h2>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="research-card">
+                        <div class="research-icon">
+                            <svg width="60" height="60" viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="40" fill="none" stroke="#FF00FF" stroke-width="2"/>
+                                <path d="M20 50 Q50 20 80 50 Q50 80 20 50" fill="none" stroke="#E0F7FA" stroke-width="2"/>
+                                <circle cx="30" cy="50" r="3" fill="#E0F7FA"/>
+                                <circle cx="50" cy="30" r="3" fill="#E0F7FA"/>
+                                <circle cx="70" cy="50" r="3" fill="#E0F7FA"/>
+                                <circle cx="50" cy="70" r="3" fill="#E0F7FA"/>
+                            </svg>
+                        </div>
+                        <h3>Generative AI</h3>
+                        <p>Advancing the state-of-the-art in generative models, from text and image synthesis to multimodal content creation.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="research-card">
+                        <div class="research-icon">
+                            <svg width="60" height="60" viewBox="0 0 100 100">
+                                <rect x="20" y="20" width="60" height="60" fill="none" stroke="#FF00FF" stroke-width="2"/>
+                                <circle cx="35" cy="35" r="5" fill="#E0F7FA"/>
+                                <circle cx="65" cy="35" r="5" fill="#E0F7FA"/>
+                                <circle cx="35" cy="65" r="5" fill="#E0F7FA"/>
+                                <circle cx="65" cy="65" r="5" fill="#E0F7FA"/>
+                                <path d="M35 35 L65 35 M35 65 L65 65 M35 35 L35 65 M65 35 L65 65" stroke="#E0F7FA" stroke-width="1"/>
+                            </svg>
+                        </div>
+                        <h3>Reinforcement Learning</h3>
+                        <p>Developing intelligent agents that learn optimal behaviors through interaction with complex environments.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="research-card">
+                        <div class="research-icon">
+                            <svg width="60" height="60" viewBox="0 0 100 100">
+                                <path d="M20 50 Q30 20 50 30 Q70 20 80 50 Q70 80 50 70 Q30 80 20 50" fill="none" stroke="#FF00FF" stroke-width="2"/>
+                                <circle cx="30" cy="40" r="3" fill="#E0F7FA"/>
+                                <circle cx="50" cy="25" r="3" fill="#E0F7FA"/>
+                                <circle cx="70" cy="40" r="3" fill="#E0F7FA"/>
+                                <circle cx="50" cy="75" r="3" fill="#E0F7FA"/>
+                                <line x1="30" y1="40" x2="50" y2="25" stroke="#E0F7FA" stroke-width="1"/>
+                                <line x1="70" y1="40" x2="50" y2="25" stroke="#E0F7FA" stroke-width="1"/>
+                                <line x1="30" y1="40" x2="50" y2="75" stroke="#E0F7FA" stroke-width="1"/>
+                                <line x1="70" y1="40" x2="50" y2="75" stroke="#E0F7FA" stroke-width="1"/>
+                            </svg>
+                        </div>
+                        <h3>Natural Language Processing</h3>
+                        <p>Creating models that understand, generate, and interact with human language at unprecedented levels.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Models/API Section -->
+    <section id="models" class="models-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h2 class="section-title">AI Models & API</h2>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="model-card">
+                        <h3>SynthexGPT-4</h3>
+                        <p>Our flagship language model with 1.7T parameters, optimized for reasoning and code generation.</p>
+                        <div class="code-snippet">
+                            <pre><code>import synthex
+
+model = synthex.load_model("synthex-gpt-4")
+response = model.generate(
+    prompt="Explain quantum computing",
+    max_tokens=500
+)
+print(response)</code></pre>
+                        </div>
+                        <a href="#" class="btn btn-outline-primary">Get API Key</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="model-card">
+                        <h3>SynthexVision</h3>
+                        <p>Multimodal model combining vision and language understanding for complex visual reasoning tasks.</p>
+                        <div class="code-snippet">
+                            <pre><code>import synthex
+
+vision_model = synthex.load_model("synthex-vision")
+result = vision_model.analyze_image(
+    image_path="scientific_diagram.jpg",
+    question="What does this diagram represent?"
+)
+print(result.answer)</code></pre>
+                        </div>
+                        <a href="#" class="btn btn-outline-primary">Get API Key</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h2 class="section-title">Research Team</h2>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="team-card">
+                        <div class="team-avatar">
+                            <div class="avatar-placeholder">DR</div>
+                        </div>
+                        <h4>Dr. Sarah Chen</h4>
+                        <p class="team-role">Chief Research Officer</p>
+                        <p class="team-bio">Leading expert in neural architecture search with 50+ publications in top-tier venues.</p>
+                        <a href="#" class="team-link">View Publications</a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="team-card">
+                        <div class="team-avatar">
+                            <div class="avatar-placeholder">MR</div>
+                        </div>
+                        <h4>Dr. Marcus Rodriguez</h4>
+                        <p class="team-role">Head of AI Safety</p>
+                        <p class="team-bio">Pioneering research in AI alignment and robustness with focus on large language models.</p>
+                        <a href="#" class="team-link">View Publications</a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="team-card">
+                        <div class="team-avatar">
+                            <div class="avatar-placeholder">AK</div>
+                        </div>
+                        <h4>Dr. Aisha Kumar</h4>
+                        <p class="team-role">Multimodal Research Lead</p>
+                        <p class="team-bio">Expert in vision-language models and cross-modal learning with breakthrough papers in CVPR.</p>
+                        <a href="#" class="team-link">View Publications</a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="team-card">
+                        <div class="team-avatar">
+                            <div class="avatar-placeholder">JT</div>
+                        </div>
+                        <h4>Dr. James Thompson</h4>
+                        <p class="team-role">Reinforcement Learning Lead</p>
+                        <p class="team-bio">Specialist in multi-agent systems and meta-learning with applications in robotics.</p>
+                        <a href="#" class="team-link">View Publications</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Careers Section -->
+    <section id="careers" class="careers-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h2 class="section-title">Join Our Team</h2>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="career-card">
+                        <h3>Senior Research Scientist</h3>
+                        <p class="career-location">San Francisco, CA • Remote</p>
+                        <p>Lead cutting-edge research in large language models and contribute to breakthrough publications.</p>
+                        <ul class="career-requirements">
+                            <li>PhD in Computer Science or related field</li>
+                            <li>5+ years research experience</li>
+                            <li>Strong publication record</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary">Apply Now</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="career-card">
+                        <h3>ML Infrastructure Engineer</h3>
+                        <p class="career-location">New York, NY • Hybrid</p>
+                        <p>Build scalable systems for training and deploying large-scale AI models.</p>
+                        <ul class="career-requirements">
+                            <li>BS/MS in Computer Science</li>
+                            <li>3+ years ML systems experience</li>
+                            <li>Expertise in PyTorch/TensorFlow</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary">Apply Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5>Academic Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">arXiv Publications</a></li>
+                        <li><a href="#">Google Scholar</a></li>
+                        <li><a href="#">Research Collaborations</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5>Contact</h5>
+                    <ul class="footer-links">
+                        <li><a href="mailto:research@synthexai.com">research@synthexai.com</a></li>
+                        <li><a href="#">Media Inquiries</a></li>
+                        <li><a href="#">Partnership Opportunities</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5>Follow Us</h5>
+                    <div class="social-links">
+                        <a href="#" class="social-link">GitHub</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="footer-bottom">© 2025 SynthexAI. Developed by <a href="https://RiverTheme.com" target="_blank" rel="noopener noreferrer">RiverTheme</a>.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
